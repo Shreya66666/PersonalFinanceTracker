@@ -1,0 +1,3 @@
+# Client-Side Personal Finance Tracker
+
+A responsive, local-first web application engineered to track daily expenses and visualize budget distribution. Built entirely with React.js and a component-based architecture, this application implements dynamic state management and seamless UI updates without page reloads. It implements persistent data storage utilizing browser `localStorage`, ensuring user transaction history and budget calculations are safely retained across sessions without requiring a backend database or external API integrations.
